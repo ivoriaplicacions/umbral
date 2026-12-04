@@ -1,0 +1,36 @@
+Recursos del rostro 3D de UMBRAL
+
+Base anatómica, variaciones y texturas: MakeHuman Community.
+Licencia de los recursos gráficos: CC0 1.0 Universal.
+https://github.com/makehumancommunity/makehuman/blob/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/LICENSE.ASSETS.md
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+
+Malla: makehuman/data/3dobjs/base.obj, con las variaciones
+caucasian-female-young.target y caucasian-male-young.target.
+Revisión: a8bc2d54ff0ac92e78ff71431b1023eda42bf482.
+Adaptación UMBRAL: extracción de cabeza y cuello, subdivisión Catmull–Clark,
+normalización de escala, conservación de UV y empaquetado binario.
+Generador reproducible: app/scripts/preparar-rostros.mjs.
+
+Piel: young_lightskinned_female_diffuse.png y young_lightskinned_male_diffuse.png,
+distribuidas con los recursos de sistema de MakeHuman.
+Origen: https://download.tuxfamily.org/makehuman/assets/1.2/base/skins/textures/
+Adaptación UMBRAL: atlas con las zonas de cabeza y cuello, resolución 1024,
+recoloración dinámica por tono de piel. Preparación: app/scripts/preparar-piel.ps1.
+
+Estos recursos son gráficos; no se ha incorporado código del programa MakeHuman.
+
+Personalización de Jacard:
+El atlas jacard-rostro.png deriva exclusivamente de la fotografía de referencia
+aportada para este proyecto. La captura original se conserva en imagenes/ del
+repositorio privado. No se aplica la licencia CC0 de MakeHuman a esa fotografía
+ni al detalle fotográfico derivado de ella.
+Preparación local: preparar-jacard.mjs y rasterizar-jacard.ps1.
+
+Peinado de Jacard: recurso de sistema bob02 de MakeHuman, incluido en el pack
+de recursos gráficos CC0. Los encabezados anteriores a 2020 de las fuentes
+originales preceden a la relicencia de los recursos gráficos.
+https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+https://download.tuxfamily.org/makehuman/assets/1.2/base/hair/bob02/
+Adaptación: ajuste al cráneo femenino, subdivisión, longitud, raya lateral y
+reflejos basados en la referencia. Preparación: preparar-pelo-jacard.mjs.
