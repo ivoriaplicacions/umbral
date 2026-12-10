@@ -1,0 +1,11 @@
+{
+  "name": "Método UMBRAL · By Jacard",
+  "short_name": "UMBRAL",
+  "description": "Dos caminos. Una nueva perspectiva.",
+  "lang": "es",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b0814",
+  "theme_color": "#0b0814",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
